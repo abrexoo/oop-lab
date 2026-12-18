@@ -1,7 +1,7 @@
 public abstract class GeoAbstract {
     private String color;
 
-    public GeoAbstract(String color) {
+    protected GeoAbstract(String color) {
         this.color = color;
     }
 
